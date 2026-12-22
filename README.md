@@ -26,6 +26,14 @@ Designed in OpenSCAD, prints upright without supports.
 Heights (mm): white king 69, queen 57, bishop 53, rook 44, knight 44, pawn 29; black 73, 59, 55, 46, 43, 35.
 Foot diameter 25–33 mm: fits any board with squares of 38 mm or more.
 
+## Printed
+
+Both sets printed on a Creality K2 Plus in PETG, each as one plate of 16 pieces (timelapse from the printer camera):
+
+| White: sphere fleet | Black: cube swarm |
+|---|---|
+| ![White set printing](docs/print_white.webp) | ![Black set printing](docs/print_black.webp) |
+
 ## Printing
 
 Ready-made STLs are in [`stl/`](stl/). Print upright, no supports, PETG or PLA.
